@@ -1,0 +1,5 @@
+
+  Obs  MAXHANDLES  CANPARALLEL  HANDLE1  HANDLE2  HANDLE3
+-----  ----------  -----------  -------  -------  -------
+    1           3            0  Free     Free     Free
+

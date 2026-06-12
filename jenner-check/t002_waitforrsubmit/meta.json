@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_waitforrsubmit",
+  "source_file": "waitforrsubmit.sas",
+  "source_blob_sha": "3b30f2210337029eff00a689a2b2b06eeb8d8b2e",
+  "source_commit": "cb19589ca6a1ecffe8cf27abd0239feea0ae53de",
+  "tier": "real_data",
+  "notes": "Caller for %WaitForRsubmit macro; tests handle reset logic after parallel step, verifies all handles return to Free state and counters reset to 0"
+}

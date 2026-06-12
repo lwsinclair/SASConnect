@@ -1,0 +1,7 @@
+                                 Stub SAS code written by RsubmitStep (no-Connect path)                                 
+
+  Obs  LINE
+    1  Data
+    2  Put
+    3  Run;
+

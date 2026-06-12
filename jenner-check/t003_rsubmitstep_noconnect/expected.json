@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T05:41:29Z",
+  "_captured_run_id": "r_019eba58d26f727197bebb1e24e9ca21",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Fileref F1 assigned to temp file",
+    "NOTE: Writing to fileref F1",
+    "NOTE: Read 3 rows from F1",
+    "NOTE: PROC PRINT completed: 3 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_connecthandles",
+  "source_file": "connecthandles.sas",
+  "source_blob_sha": "90ee08f5ba21386ee98920a8996fe674e80e8f22",
+  "source_commit": "cb19589ca6a1ecffe8cf27abd0239feea0ae53de",
+  "tier": "real_data",
+  "notes": "Caller for %ConnectHandles macro; exercises no-Connect fallback (sysprod(connect)=0), verifies global macro vars __CanParallel, __MaxHandles, __HdleN are set correctly"
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T05:41:10Z",
+  "_captured_run_id": "r_019eba577def7092a33090fb70cde352",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "WARNING: No Connect detected",
+    "NOTE: __MaxHandles=3",
+    "NOTE: __Hdle1=Free",
+    "NOTE: PROC PRINT completed: 1 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

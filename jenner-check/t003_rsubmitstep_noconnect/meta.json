@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_rsubmitstep_noconnect",
+  "source_file": "rsubmitstep.sas",
+  "source_blob_sha": "bf53d49b9721502e9bdad0ab0c72d51c5d658681",
+  "source_commit": "cb19589ca6a1ecffe8cf27abd0239feea0ae53de",
+  "tier": "real_data",
+  "notes": "Exercises the FILENAME TEMP file-write pattern from %RsubmitStep; writes the no-Connect stub script to a temp file and reads it back to verify the DATA step FILE/INFILE round-trip"
+}

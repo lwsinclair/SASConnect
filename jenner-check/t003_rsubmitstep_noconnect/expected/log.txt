@@ -1,0 +1,21 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Fileref F1 assigned to temp file.
+NOTE: DATA _Null_
+
+NOTE: Writing to fileref F1 (/tmp/work/jenner_temp_F1.tmp)
+NOTE: DATA _null_ completed. Output written to fileref F1 (/tmp/work/jenner_temp_F1.tmp)
+NOTE: DATA stub_content
+
+NOTE: Reading from fileref F1 (jenner_temp_F1.tmp)
+
+NOTE: Read 3 rows from F1.
+NOTE: Wrote stub_content (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=stub_content
+
+NOTE: PROC PRINT completed: 3 observations printed, 1 variables

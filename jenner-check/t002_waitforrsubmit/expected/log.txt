@@ -1,0 +1,22 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+WARNING: No Connect detected
+NOTE: Unassign used Handles
+NOTE: Before WaitForRsubmit: Handle1=Free Handle2=Free
+NOTE: After WaitForRsubmit: Handle1=Free Handle2=Free
+NOTE: HandlesUsed=0
+NOTE: HandlesUsedTxt=
+NOTE: Option OBS changed to 100.
+NOTE: Fileref F1 assigned to temp file.
+NOTE: Fileref F2 assigned to temp file.
+NOTE: DATA cleanup_check
+
+
+NOTE: Wrote cleanup_check (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cleanup_check
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
